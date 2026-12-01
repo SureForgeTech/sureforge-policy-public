@@ -11,7 +11,8 @@
 # Seconds to wait for a response before giving up on one attempt.
 timeout = 30
 
-# Retry failed requests (connection errors, 5xx, 429) before reporting them.
+# Retry throttled (429) and timed-out requests before reporting them. lychee
+# 0.24 does not retry connection errors or other 5xx responses.
 max_retries = 5
 
 # Seconds to wait between retries.
