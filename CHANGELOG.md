@@ -37,7 +37,7 @@ PR title prefix matches the highest-tier label added:
 
 ### [INTERNAL]
 
-- Run Markdown lint, Link check and Secret scan on GitHub-hosted Ubuntu for fork pull requests.
+- Run Markdown lint, Link check and Secret scan on GitHub-hosted Ubuntu for fork pull requests. Keep private-path findings out of public CI logs.
 - Wire scripts/check-no-private-paths.sh into the secret-scan workflow so CI validates private path and identifier restrictions on every pull request and push to main (#23).
 - Correct stale workflow comments: `LINUX_RUNNER_LABELS` and `MACOS_RUNNER_LABELS` are repository variables set to GitHub-hosted labels that override the organization's self-hosted values, not org variables holding self-hosted labels.
 - Pull requests are now welcome with a DCO sign-off (`git commit -s`): `CONTRIBUTING.md` says so, and a new `dco` workflow checks the sign-off on pull requests from outside contributors.
