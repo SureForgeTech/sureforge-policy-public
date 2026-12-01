@@ -18,7 +18,9 @@ concurrency:
 
 jobs:
   markdown-lint:
-    # LINUX_RUNNER_LABELS is an org variable holding a JSON array of self-hosted runner labels.
+    # LINUX_RUNNER_LABELS is a repository variable holding a JSON array of runner
+    # labels; this public repository sets it to GitHub-hosted labels, overriding
+    # the organization's self-hosted values, which public repositories must not use.
     runs-on: ${{ fromJSON(vars.LINUX_RUNNER_LABELS) }}
     # Measured 2026-10-31 over the last 8 successful runs: at most 0.3 min of running time.
     timeout-minutes: 10
@@ -26,8 +28,8 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           persist-credentials: false
-      # The self-hosted Linux runners do not ship Node; setup-node installs it
-      # into the runner's tool cache without root.
+      # GitHub-hosted runners ship Node, but setup-node pins the lint to Node 22
+      # in the runner's tool cache without root.
       - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
         with:
           node-version: 22

@@ -37,6 +37,7 @@ PR title prefix matches the highest-tier label added:
 
 ### [INTERNAL]
 
+- Correct stale workflow comments: `LINUX_RUNNER_LABELS` and `MACOS_RUNNER_LABELS` are repository variables set to GitHub-hosted labels that override the organization's self-hosted values, not org variables holding self-hosted labels.
 - Pull requests are now welcome with a DCO sign-off (`git commit -s`): `CONTRIBUTING.md` says so, and a new `dco` workflow checks the sign-off on pull requests from outside contributors.
 - State in `CONTRIBUTING.md` that issues are welcome and outside pull requests are not accepted for now, and label the pull request checklist as a maintainer step.
 - `NOTICE` now names SureForgeTech as the copyright holder and in the attribution line; the CC BY 4.0 licence text is unchanged.
