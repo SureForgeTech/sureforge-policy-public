@@ -1,0 +1,23 @@
+# Link-check resilience tuning for lychee (auto-loaded from the repository root
+# by both scripts/validate-public-repo.sh and the Link check workflow).
+# Tuning only: no hosts are excluded and no link is skipped; every URL is still
+# checked on every run.
+#
+# Why: on 2026-11-30/12-01 the required Link check went red twice for reasons
+# outside the repository (transient runner-network and external-site failures),
+# blocking unrelated pull requests. Retries ride out short throttling windows;
+# 429 (rate limited) counts as alive because the resource exists.
+
+# Seconds to wait for a response before giving up on one attempt.
+timeout = 30
+
+# Retry throttled (429) and timed-out requests before reporting them. lychee
+# 0.24 does not retry connection errors or other 5xx responses.
+max_retries = 5
+
+# Seconds to wait between retries.
+retry_wait_time = 10
+
+# Status codes treated as success: lychee's default 2xx acceptance plus 429
+# (too many requests: the resource exists but is throttling the checker).
+accept = ["200..=299", 429]
