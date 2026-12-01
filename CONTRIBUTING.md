@@ -16,7 +16,7 @@ merges it.
 CodeRabbit (free open-source plan) may comment on pull requests. Its reviews are advice only and never required. On repositories with fewer than 10 stars it does not run on its own; comment `@coderabbitai review` to trigger it.
 
 - For how to write a good issue, see the
-  [SureForgeTech contributing guide](https://github.com/SureForgeTech/.github/blob/main/CONTRIBUTING.md).
+  [SureForgeTech contributing guide](https://raw.githubusercontent.com/SureForgeTech/.github/main/CONTRIBUTING.md).
 - Do not report security problems in a public issue; follow
   [SECURITY.md](SECURITY.md).
 
