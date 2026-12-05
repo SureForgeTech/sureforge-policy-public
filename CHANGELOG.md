@@ -37,6 +37,7 @@ PR title prefix matches the highest-tier label added:
 
 ### [INTERNAL]
 
+- Link the README’s Roadmap section to the public roadmap.
 - Add `lychee.toml` with retry, timeout and 429-acceptance tuning so transient external failures stop redding the required Link check; no hosts are excluded and every link is still checked.
 - Run Markdown lint, Link check and Secret scan on GitHub-hosted Ubuntu for fork pull requests. Keep private-path findings out of public CI logs. Link directly to the organization’s contribution guide source.
 - Wire scripts/check-no-private-paths.sh into the secret-scan workflow so CI validates private path and identifier restrictions on every pull request and push to main (#23).
