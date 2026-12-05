@@ -2,7 +2,7 @@
 
 **Security-led, evidence-backed compliance automation for regulated cloud environments.**
 
-Policy Forge helps security, compliance, and cloud engineering teams continuously connect findings, evidence, POA&Ms, controls, assessments, and authorization packages without slowing remediation.
+Policy Forge helps security, compliance, and cloud engineering teams continuously connect findings, evidence, Plans of Action and Milestones (POA&Ms), controls, assessments, and authorization packages without slowing remediation.
 
 ## Executive Summary
 
