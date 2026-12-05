@@ -97,6 +97,8 @@ The samples use placeholders such as `acme-regulated-cloud`, `aws-account-000000
 
 ## Roadmap
 
+See [the public roadmap](docs/roadmap/public-roadmap.md) for the published view of these themes.
+
 Near-term roadmap themes:
 
 - Stronger control history
