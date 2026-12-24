@@ -32,7 +32,7 @@ PR title prefix matches the highest-tier label added:
 
 - Show only commands that the product has, with output from a test installation, and say how to ask for access before showing them.
 - Say that SureForge Policy is the product's name and Policy Forge its earlier name.
-- Bring the README, workflows, security pages, roadmap and image contract in line with the current product.
+- Bring the README, workflows, docs, roadmap and image contract in line with the current product.
 - Point `SECURITY.md`, `docs/security/vulnerability-disclosure.md` and `NOTICE` at the moved and renamed repository `SureForgeTech/sureforge-policy-public`.
 - State the supported container platforms and that Kubernetes deployment is no longer offered; drop Kubernetes from the image contract's secret-mount note.
 - Document that the image contains no `curl` and give the health probe command; list the vulnerability scan reports among release verification files.
