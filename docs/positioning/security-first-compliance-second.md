@@ -10,8 +10,8 @@ In regulated environments, teams sometimes wait for compliance review before tak
 - Compliance review happens against captured source records.
 - Evidence is preserved when the work occurs.
 - POA&Ms remain tied to real findings.
-- Control status changes require traceable rationale.
+- Control posture is calculated from evidence and findings.
 
 ## Human Accountability
 
-Automation can reduce manual effort, but accountability remains human. AI-assisted workflows can draft summaries, suggest mappings, and prepare review material. They do not silently change compliance status or become the authoritative record.
+Automation can reduce manual effort, but accountability remains human. AI-assisted workflows can draft summaries, suggest mappings, and prepare review material. They do not become the authoritative record.

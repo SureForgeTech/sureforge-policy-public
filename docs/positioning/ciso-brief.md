@@ -8,7 +8,7 @@ Most compliance programs fail operationally when evidence, POA&Ms, control statu
 
 ## What Changes
 
-Engineers remediate risk first. ISSOs and compliance staff validate the work asynchronously. Assessors review source evidence instead of reconstructed summaries. AOs receive packages assembled from auditable records. CISOs see posture that can be drilled down to the finding, evidence, POA&M, control, and assessment level.
+Engineers remediate risk first. ISSOs and compliance staff review the work asynchronously. Assessors review source evidence instead of reconstructed summaries. AOs receive packages assembled from auditable records. CISOs see posture that can be drilled down to the finding, evidence, POA&M, control, and assessment level.
 
 ## Why It Matters
 
@@ -26,7 +26,7 @@ Policy Forge supports a shared workflow:
 2. Findings are deduplicated and mapped to controls.
 3. Engineers remediate or document risk treatment.
 4. Evidence is captured as immutable source material.
-5. ISSOs validate remediation and attest to control impact.
+5. ISSOs review remediation evidence and record POA&M decisions.
 6. Assessors review evidence and control history.
 7. Authorization packages are assembled from the underlying records.
 

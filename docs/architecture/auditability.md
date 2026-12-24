@@ -1,6 +1,6 @@
 # Auditability
 
-Policy Forge is designed around immutable evidence and append-only audit history.
+Policy Forge is designed around immutable evidence and a recorded audit history.
 
 ## Evidence
 
@@ -8,7 +8,7 @@ Evidence is captured as a source record with metadata describing what it support
 
 ## Audit History
 
-Material workflow events are appended to history instead of overwritten. Reviewers can see when status changed, why it changed, and which source records supported the decision.
+Material workflow events are recorded with the person, the time and, where one is required, the reason. Reviewers can follow a decision back to its source records.
 
 ## Dashboards
 

@@ -5,12 +5,11 @@ Policy Forge follows a public-safe security model centered on traceability, leas
 ## Principles
 
 - Preserve source records.
-- Keep remediation and attestation distinct.
-- Require traceable rationale for compliance status changes.
+- Keep remediation and compliance review distinct.
+- Calculate control posture from evidence and findings.
 - Treat AI output as advisory.
 - Avoid hidden dashboard calculations.
 - Support restricted and regulated operating models.
-- Keep customer data inside its system boundary.
 - Require two-person approval to remove imported data.
 - Link OpenID Connect sign-in to existing accounts only by an email the identity provider marks as verified.
 - Protect enrolled MFA from replacement.

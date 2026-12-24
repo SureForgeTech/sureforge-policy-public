@@ -23,13 +23,16 @@ PR title prefix matches the highest-tier label added:
 
 ### [FEATURE]
 
-- Document release v4.4.0 capabilities: reversible import removal with two-person approval, accepted risk counted separately with a reason and optional expiry, and POA&Ms for findings synced from integrations (README, continuous monitoring and ISSO workflows).
-- Document POA&M timeliness showing `UNKNOWN` when serious findings have no POA&M, and the **Generate missing POA&Ms** action.
-- Add v4.4.0 security principles to `docs/security/security-model.md` and release image signing, SBOMs and scan reports to `docs/security/sbom-and-supply-chain.md`.
-- Note AWS Security Hub, Inspector and GuardDuty control mapping, and the current auto-close limitation, in the roadmap pages.
+- Document release v4.4.0 capabilities: reversible import removal with two-person approval, accepted risk counted separately with a reason, and POA&Ms for findings synced from integrations (README, continuous monitoring and ISSO workflows).
+- Document POA&M timeliness showing `UNKNOWN` when serious findings have no POA&M.
+- Add v4.4.0 security principles to `docs/security/security-model.md` and release file signing, SBOMs and scan reports to `docs/security/sbom-and-supply-chain.md`.
+- Note AWS Security Hub, Inspector and GuardDuty control mapping, and the current closing limitation, in the roadmap pages.
 
 ### [FIX]
 
+- Show only commands that the product has, with output from a test installation, and say how to ask for access before showing them.
+- Say that SureForge Policy is the product's name and Policy Forge its earlier name.
+- Bring the README, workflows, security pages, roadmap and image contract in line with the current product.
 - Point `SECURITY.md`, `docs/security/vulnerability-disclosure.md` and `NOTICE` at the moved and renamed repository `SureForgeTech/sureforge-policy-public`.
 - State the supported container platforms and that Kubernetes deployment is no longer offered; drop Kubernetes from the image contract's secret-mount note.
 - Document that the image contains no `curl` and give the health probe command; list the vulnerability scan reports among release verification files.
@@ -37,6 +40,7 @@ PR title prefix matches the highest-tier label added:
 
 ### [INTERNAL]
 
+- Remove an unused agent stub, an unused notes folder and an unused placeholder logo.
 - Define Plans of Action and Milestones at first mention in the README.
 - Link the README’s Roadmap section to the public roadmap.
 - Add `lychee.toml` with retry, timeout and 429-acceptance tuning so transient external failures stop redding the required Link check; no hosts are excluded and every link is still checked.

@@ -1,12 +1,12 @@
 # ISSO Workflow
 
-ISSOs use Policy Forge to validate remediation, maintain POA&M integrity, and attest to control impact.
+ISSOs use Policy Forge to review remediation, maintain POA&M integrity, and prepare assessments.
 
-1. Review findings marked ready for validation.
+1. Review open and recently resolved findings.
 2. Inspect remediation evidence and source scan context.
-3. Confirm whether the POA&M item can be updated.
-4. Record attestation with rationale.
-5. Update control posture through a traceable workflow.
+3. Open a POA&M item for a finding that cannot be fixed now, and record why.
+4. Close a POA&M item when the evidence supports it and its owner, target date and recommendation are filled in.
+5. Check control posture, which is calculated from the evidence.
 6. Prepare assessment-ready records.
 
 ## Correcting a bad import

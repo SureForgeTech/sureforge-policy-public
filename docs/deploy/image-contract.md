@@ -26,7 +26,7 @@ All endpoints are under `/api` except `/healthz`.
 | --- | --- |
 | `/healthz` | Liveness, no database access, never `503`. |
 | `/api/live` | Liveness, no database access, never `503`. |
-| `/api/ready` | Pings the database and reports `schema_version`, `migrations_current`, and `schema_compatible`. Returns `503` only when the database check raises. It does not return `503` for an out-of-date schema; read `migrations_current`. |
+| `/api/ready` | Pings the database and reports `schema_version`, `migrations_current`, and `schema_compatible`. Returns `503` when the database check fails, and when the schema is older than the image needs or not compatible with it. |
 | `/api/ready/deep` | Full health check against the database and expected schema. Returns `503` if any subcheck is unhealthy. Anonymous access is rate-limited. |
 
 ## Entrypoint modes
@@ -66,7 +66,7 @@ Writable paths needed besides the data directory are `/tmp`, `/run/nginx`, `/run
 
 ## Verification
 
-Each release attaches docker-save tarballs for the engine, UI, and combined images (`linux/amd64` by default, `-arm64.tar` for `linux/arm64`), SPDX JSON SBOMs, a vulnerability scan report for the combined image (`trivy-app-vX.json`), an OpenAPI 3.1 document, and `SHA256SUMS`. The tarballs, the OpenAPI document, and `SHA256SUMS` are signed keyless with cosign (`.sig` and `.pem` next to each file).
+Each release attaches docker-save tarballs for the engine, UI, and combined images (`linux/amd64` by default, `-arm64.tar` for `linux/arm64`), SPDX JSON SBOMs, vulnerability scan reports for the three images (`trivy-*.json`), an OpenAPI 3.1 document, and `SHA256SUMS`. The tarballs, the OpenAPI document, and `SHA256SUMS` are signed keyless with cosign (`.sig` and `.pem` next to each file).
 
 Verify a file with cosign against its `.sig` and `.pem`. The certificate must come from the GitHub OIDC issuer and name the product's release workflow in the release repository. The release repository (`<RELEASE_REPOSITORY>`, as `owner/name`) is supplied with your release delivery; pin it, because without it any GitHub repository's workflow of the same name would also verify:
 

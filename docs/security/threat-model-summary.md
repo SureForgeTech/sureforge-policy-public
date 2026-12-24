@@ -3,7 +3,7 @@
 Public-safe threat model themes include:
 
 - Prevent unauthorized changes to evidence.
-- Prevent silent compliance status changes.
+- Keep control posture tied to source records.
 - Protect sensitive assessment and package data.
 - Preserve traceability from findings to authorization decisions.
 - Reduce risk from over-trusted automation.

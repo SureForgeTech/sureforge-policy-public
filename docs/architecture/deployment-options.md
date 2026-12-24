@@ -2,10 +2,10 @@
 
 Policy Forge is intended for regulated cloud operating models, including environments with stricter isolation requirements.
 
-Public deployment descriptions stay conceptual:
+You run it in your own environment; it is not a hosted service. Public deployment descriptions stay conceptual:
 
-- Cloud-hosted deployment
-- Customer-managed deployment
+- Deployment in your own cloud account
+- Deployment on your own servers with Docker
 - Restricted network deployment
 - Air-gapped readiness path
 
