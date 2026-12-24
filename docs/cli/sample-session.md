@@ -24,6 +24,9 @@ $ policy-forge findings show <finding-id>
 After the fix, a second scan reports that the check passes. The finding is resolved and both scans stay on record as evidence:
 
 ```text
+$ policy-forge scan create --account <account-id> --type aws
+Scan created: <scan-2> (status: running)
+
 $ policy-forge scan ingest <scan-2> --file results-after-fix.json --boundary <boundary-id>
 Ingested: 2 evidence, 0 findings created, 0 updated, 1 resolved
 ```
