@@ -10,11 +10,11 @@ Needs authorization packages that can be traced to current records and risk deci
 
 ## ISSO
 
-Needs efficient attestation workflows, POA&M traceability, and control history.
+Needs efficient review workflows, POA&M traceability, and control history.
 
 ## Assessor
 
-Needs reviewable evidence, clear control mappings, and immutable audit history.
+Needs reviewable evidence, clear control mappings, and a clear audit history.
 
 ## Cloud Engineer
 

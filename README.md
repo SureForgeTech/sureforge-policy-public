@@ -1,12 +1,16 @@
-# Policy Forge
+# SureForge Policy (Policy Forge)
 
 **Security-led, evidence-backed compliance automation for regulated cloud environments.**
+
+SureForge Policy is the product's name. Policy Forge is its earlier name; the application, its command line and most pages here still use it.
+
+The product is proprietary and not available for public download. To ask about access or an evaluation, [contact SureForgeTech](https://sureforgetech.com/support/).
 
 Policy Forge helps security, compliance, and cloud engineering teams continuously connect findings, evidence, Plans of Action and Milestones (POA&Ms), controls, assessments, and authorization packages without slowing remediation.
 
 ## Executive Summary
 
-Policy Forge is built for environments where security outcomes matter more than checkbox compliance. Engineers remediate first. Compliance attests asynchronously. Evidence is immutable. POA&Ms trace to real findings. Dashboards are backed by real source data. Authorization packages are assembled from auditable records, not recreated during audit season.
+Policy Forge is built for environments where security outcomes matter more than checkbox compliance. Engineers remediate first. Compliance reviews asynchronously. Evidence is immutable. POA&Ms trace to real findings. Dashboards are backed by real source data. Authorization packages are assembled from auditable records, not recreated during audit season.
 
 The result is a shared operating model for CISOs, Authorizing Officials, ISSOs, assessors, and cloud engineers: fix risk quickly, preserve proof automatically, and keep authorization decisions tied to current posture.
 
@@ -21,22 +25,22 @@ The result is a shared operating model for CISOs, Authorizing Officials, ISSOs, 
 
 ## Security First, Compliance With Proof
 
-Policy Forge does not make engineers wait for compliance approval before fixing risk. Engineers fix security issues quickly; compliance records, validates, attests, and packages the evidence.
+Policy Forge does not make engineers wait for compliance approval before fixing risk. Engineers fix security issues quickly; compliance reviews, records, and packages the evidence.
 
 Compliance is essential to the operating model. Policy Forge keeps it tied to source records so compliance can prove what happened, who reviewed it, and why risk decisions are defensible.
 
 ## Core Capabilities
 
-- Scan ingestion
+- Ingestion of results from your existing scanners and security tools (it does not run scanners itself)
 - Finding deduplication
 - Control mapping
-- POA&M generation
+- POA&M tracking, opened by a reviewer who records a reason
 - Evidence management
 - Assessment workflows
 - SSP support
 - Authorization package assembly
 - Waivers and risk acceptances
-- Accepted risk shown separately from open findings, with a reason and an optional expiry
+- Accepted risk shown separately from open findings, with a reason and, for a risk accepted on a single finding, an expiry date
 - Reversible import removal with two-person approval
 - POA&Ms for findings synced from integrations (GitHub, AWS Security Hub)
 - Continuous monitoring
@@ -48,9 +52,9 @@ Compliance is essential to the operating model. Policy Forge keeps it tied to so
 Policy Forge is designed around records that can be inspected, traced, and challenged.
 
 - Evidence is immutable after capture.
-- Audit history is immutable and append-only.
+- Audit history records who changed what, and when.
 - Dashboard calculations are explainable.
-- Compliance status changes are never silent.
+- Control posture is calculated from evidence and findings.
 - Every executive tile drills down to source records.
 - Bad imports are hidden, never deleted, and can be restored.
 - Missing POA&M coverage shows as unknown, not as passing.
@@ -76,8 +80,8 @@ flowchart LR
 
 ## Example Workflows
 
-- A cloud engineer fixes a critical finding, attaches remediation evidence, and links the change to the originating scan.
-- An ISSO validates remediation, records attestation, and updates control posture without blocking the fix.
+- A cloud engineer fixes a critical finding and sends a new scan result; a passing result resolves the finding and becomes evidence.
+- An ISSO reviews the new evidence and decides about the linked POA&M without blocking the fix.
 - An assessor reviews evidence, traceability, and control history from source records.
 - An AO receives an authorization package assembled from current, auditable artifacts.
 - A CISO sees continuous posture with drill-down from executive tiles to findings, evidence, POA&Ms, and controls.

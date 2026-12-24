@@ -6,8 +6,8 @@ When posture changes, reviewers can see whether the change came from a new findi
 
 ## Accepted risk
 
-Accepted risk is counted separately from open findings. Each acceptance records a reason and can carry an expiry date. When an acceptance expires, the finding returns to open on dashboards and finding lists.
+Accepted risk is counted separately from open findings. Each acceptance records a reason. A risk accepted on a single finding needs an expiry date; other acceptances can carry one. When an acceptance expires, the finding returns to open on dashboards and finding lists.
 
 ## POA&M timeliness
 
-POA&M timeliness shows as unknown, not as passing, when serious findings have no POA&M. Missing records never read as compliant. The **Generate missing POA&Ms** action creates POA&M records for those findings so timeliness can be measured.
+POA&M timeliness shows as unknown, not as passing, when serious findings have no POA&M. A signed-in reviewer opens a POA&M for a finding and records the reason.

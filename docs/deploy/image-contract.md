@@ -26,7 +26,7 @@ All endpoints are under `/api` except `/healthz`.
 | --- | --- |
 | `/healthz` | Liveness, no database access, never `503`. |
 | `/api/live` | Liveness, no database access, never `503`. |
-| `/api/ready` | Pings the database and reports `schema_version`, `migrations_current`, and `schema_compatible`. Returns `503` only when the database check raises. It does not return `503` for an out-of-date schema; read `migrations_current`. |
+| `/api/ready` | Pings the database and reports `schema_version`, `migrations_current`, and `schema_compatible`. Returns `503` when the database check fails, and when the schema is older than the image needs or not compatible with it. |
 | `/api/ready/deep` | Full health check against the database and expected schema. Returns `503` if any subcheck is unhealthy. Anonymous access is rate-limited. |
 
 ## Entrypoint modes
